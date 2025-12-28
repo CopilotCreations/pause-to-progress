@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0"/>
+    
+    <!-- Eye symbol - representing observation -->
+    <path
+        android:fillColor="#E94560"
+        android:pathData="M54,42c-15,0 -27,8 -32,12c5,4 17,12 32,12c15,0 27,-8 32,-12c-5,-4 -17,-12 -32,-12z"/>
+    
+    <!-- Pupil -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M54,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    
+    <!-- Reflection dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,51m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    
+    <!-- Closed eye line (representing "not looking") -->
+    <path
+        android:strokeColor="#E94560"
+        android:strokeWidth="2"
+        android:pathData="M30,68 Q54,58 78,68"/>
+    
+</vector>

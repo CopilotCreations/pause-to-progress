@@ -1,0 +1,2 @@
+# Python dependencies for build script
+# (No additional dependencies required - uses only standard library)
