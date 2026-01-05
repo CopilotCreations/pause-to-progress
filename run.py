@@ -9,7 +9,15 @@ import sys
 import os
 
 def run_gradle(command: str, *args) -> int:
-    """Run a Gradle command with optional arguments."""
+    """Run a Gradle command with optional arguments.
+
+    Args:
+        command: The Gradle command to execute (e.g., 'assembleDebug', 'test').
+        *args: Additional arguments to pass to the Gradle command.
+
+    Returns:
+        The exit code from the Gradle process.
+    """
     gradle_wrapper = "gradlew.bat" if sys.platform == "win32" else "./gradlew"
     
     # Change to project directory
@@ -23,6 +31,12 @@ def run_gradle(command: str, *args) -> int:
 
 
 def main():
+    """Parse command-line arguments and execute the corresponding Gradle task.
+
+    Returns:
+        The exit code: 0 for success or help display, 1 for unknown commands,
+        or the Gradle process exit code.
+    """
     if len(sys.argv) < 2:
         print("""
 Echoes Between Notifications - Build Script
